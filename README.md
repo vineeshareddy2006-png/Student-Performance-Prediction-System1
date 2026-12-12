@@ -2,11 +2,10 @@
 
 Domain: Artificial Intelligence and Machine Learning
 
-#Programming Language: Python
+Platform: Google Colab
 
-#Platform: Google Colab
-#Introduction
-2. The Student Performance Prediction System is a Machine Learning project that predicts students' academic performance based on their study hours, attendance percentage, and previous examination marks.
+# Introduction
+The Student Performance Prediction System is a Machine Learning project that predicts students' academic performance based on their study hours, attendance percentage, and previous examination marks.
 The system analyzes student data and predicts whether a student is likely to Pass or Fail.
 # Main Objective
 The main objective is to use Machine Learning to analyze student academic information and predict their performance.
